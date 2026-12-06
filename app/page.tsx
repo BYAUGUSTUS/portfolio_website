@@ -78,14 +78,10 @@ export default function HomePage() {
     <div className="w-full relative overflow-x-hidden">
       <SoundToggle />
 
-      {/* UNDIVIDED EXTENDED HERO SECTION (Border at Bottom Cuts Tree Soil Cleanly) */}
+      {/* UNDIVIDED EXTENDED HERO SECTION (Zone 1: Grainy Beige + Ruled Lines) */}
       <div
         ref={heroRef}
-        className="w-full relative overflow-hidden border-b-2 border-black"
-        style={{
-          backgroundImage:
-            "repeating-linear-gradient(to bottom, transparent 0px, transparent 39px, rgba(17, 17, 17, 0.07) 39px, rgba(17, 17, 17, 0.07) 40px)",
-        }}
+        className="w-full relative overflow-hidden border-b-2 border-black hero-grainy-beige"
       >
         {/* Full-Hero Falling Leaves (Travels Full Pixel Height of Extended Hero & Unmounts Past Fold) */}
         {isHeroInView && (
@@ -130,7 +126,7 @@ export default function HomePage() {
           </div>
         )}
 
-        {/* Character / Art Cutout Slots (Drop PNGs in public/ghibli/) */}
+        {/* 4 Floating Art Posters */}
         <div
           aria-hidden="true"
           className="hidden md:block absolute top-24 left-[3%] lg:left-[5%] w-36 lg:w-52 h-36 lg:h-52 pointer-events-none z-20 -rotate-6"
@@ -282,11 +278,6 @@ export default function HomePage() {
                   />
                 </svg>
               </div>
-
-              {/* <div className="inline-flex items-center gap-2.5 font-mono text-xs sm:text-sm font-bold uppercase tracking-widest text-black/85">
-                <span className="w-3 h-3 rounded-full bg-[#233391] border border-black inline-block" />
-                <span>ROBOTICS &amp; PHYSICAL AI</span>
-              </div> */}
 
               <div className="flex items-center gap-2 rotate-2">
                 <svg
@@ -533,14 +524,8 @@ export default function HomePage() {
         </section>
       </div>
 
-      {/* SEAMLESS RULED-NOTEBOOK FLOW (No Division Lines Between Hero Ending & Footer Starting) */}
-      <div
-        className="w-full relative"
-        style={{
-          backgroundImage:
-            "repeating-linear-gradient(to bottom, transparent 0px, transparent 39px, rgba(17, 17, 17, 0.06) 39px, rgba(17, 17, 17, 0.06) 40px)",
-        }}
-      >
+      {/* ZONE 2: LIGHT COOL-MIST SCHEME (Hero End Line -> Footer Start Line) */}
+      <div className="w-full relative body-light-mist">
         <WorkSection />
         <StackSection />
         <GitHubActivity />

@@ -12,9 +12,9 @@
 }
 
 :root {
-  --bg-paper: #eae6de;
-  --bg-card: #eae6de;
-  --bg-elevated: #f3efe8;
+  --bg-paper: #edf1f4;
+  --bg-card: #f7f4ed;
+  --bg-elevated: #f3f6f8;
   --ink: #111111;
   --ink-soft: rgba(17, 17, 17, 0.8);
   --ink-muted: rgba(17, 17, 17, 0.65);
@@ -118,6 +118,29 @@ textarea {
 ::selection {
   background-color: #DE9E48;
   color: #111111;
+}
+
+/* Zone 1: Tactile Grainy Beige + Ruled Notebook Lines for the Extended Hero */
+.hero-grainy-beige {
+  background-color: #e7e1d3;
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperGrain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperGrain)' opacity='0.075'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 39px,
+      rgba(17, 17, 17, 0.065) 39px,
+      rgba(17, 17, 17, 0.065) 40px
+    );
+}
+
+/* Zone 2: Clean Light Cool-Mist Scheme (Hero End Line -> Footer Start Line) */
+.body-light-mist {
+  background-color: #f8f6f2;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(185, 115, 108, 0.08) 0px, rgba(185, 115, 108, 0.08) 1px, transparent 1px, transparent 22px),
+    repeating-linear-gradient(-45deg, rgba(185, 115, 108, 0.08) 0px, rgba(185, 115, 108, 0.08) 1px, transparent 1px, transparent 22px),
+    linear-gradient(180deg, #f8f6f2 0%, #f3e5e2 100%);
 }
 
 /* Warm newsprint / inverted sumi paper texture */
