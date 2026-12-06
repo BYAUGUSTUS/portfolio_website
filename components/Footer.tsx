@@ -36,7 +36,7 @@ export default function Footer() {
         }}
       >
         <span className="font-mono text-[10px] sm:text-xs font-bold uppercase tracking-widest text-black pl-8 sm:pl-10">
-          © {new Date().getFullYear()} HITEN BALARA
+          © 2026 HITEN BALARA
         </span>
 
         <button
