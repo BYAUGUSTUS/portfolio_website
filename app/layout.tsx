@@ -4,7 +4,7 @@ import localFont from "next/font/local";
 import { Inter, JetBrains_Mono, Caveat } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Footer";
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/next";
 
 const beauRivage = localFont({
   src: "../public/fonts/BeauRivage-Regular.ttf",
