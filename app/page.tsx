@@ -133,65 +133,53 @@ export default function HomePage() {
         {/* Character / Art Cutout Slots (Drop PNGs in public/ghibli/) */}
         <div
           aria-hidden="true"
-          className="hidden md:block absolute top-28 left-[5%] lg:left-[8%] w-28 lg:w-36 h-28 lg:h-36 pointer-events-none z-20 -rotate-6"
+          className="hidden md:block absolute top-24 left-[3%] lg:left-[5%] w-36 lg:w-52 h-36 lg:h-52 pointer-events-none z-20 -rotate-6"
         >
           <Image
-            src="/ghibli/char1.png"
-            alt=""
+            src="/ghibli/char1.jpg"
+            alt="Poster 1"
             fill
-            className="object-contain drop-shadow-[3px_3px_0px_rgba(0,0,0,0.18)]"
+            className="object-contain drop-shadow-[4px_4px_0px_rgba(0,0,0,0.22)]"
             unoptimized
-            onError={(e) => {
-              e.currentTarget.style.display = "none";
-            }}
           />
         </div>
 
         <div
           aria-hidden="true"
-          className="hidden md:block absolute top-24 right-[5%] lg:right-[8%] w-28 lg:w-36 h-28 lg:h-36 pointer-events-none z-20 rotate-6"
+          className="hidden md:block absolute top-20 right-[3%] lg:right-[5%] w-36 lg:w-52 h-36 lg:h-52 pointer-events-none z-20 rotate-6"
         >
           <Image
-            src="/ghibli/char2.png"
-            alt=""
+            src="/ghibli/char2.jpg"
+            alt="Poster 2"
             fill
-            className="object-contain drop-shadow-[3px_3px_0px_rgba(0,0,0,0.18)]"
+            className="object-contain drop-shadow-[4px_4px_0px_rgba(0,0,0,0.22)]"
             unoptimized
-            onError={(e) => {
-              e.currentTarget.style.display = "none";
-            }}
           />
         </div>
 
         <div
           aria-hidden="true"
-          className="hidden lg:block absolute top-[50%] left-[3%] w-32 h-32 pointer-events-none z-20 rotate-3"
+          className="hidden lg:block absolute top-[45%] left-[2%] w-48 h-48 pointer-events-none z-20 rotate-3"
         >
           <Image
-            src="/ghibli/char3.png"
-            alt=""
+            src="/ghibli/char3.jpg"
+            alt="Poster 3"
             fill
-            className="object-contain drop-shadow-[3px_3px_0px_rgba(0,0,0,0.18)]"
+            className="object-contain drop-shadow-[4px_4px_0px_rgba(0,0,0,0.22)]"
             unoptimized
-            onError={(e) => {
-              e.currentTarget.style.display = "none";
-            }}
           />
         </div>
 
         <div
           aria-hidden="true"
-          className="hidden lg:block absolute top-[46%] right-[4%] w-32 h-32 pointer-events-none z-20 -rotate-6"
+          className="hidden lg:block absolute top-[42%] right-[3%] w-48 h-48 pointer-events-none z-20 -rotate-6"
         >
           <Image
-            src="/ghibli/char4.png"
-            alt=""
+            src="/ghibli/char4.jpg"
+            alt="Poster 4"
             fill
-            className="object-contain drop-shadow-[3px_3px_0px_rgba(0,0,0,0.18)]"
+            className="object-contain drop-shadow-[4px_4px_0px_rgba(0,0,0,0.22)]"
             unoptimized
-            onError={(e) => {
-              e.currentTarget.style.display = "none";
-            }}
           />
         </div>
 
