@@ -51,6 +51,9 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  verification: {
+    google: "CplEQZsy2I2ENpP2s9iPlCx9aBTZiRalpB5U2XQYCsQ",
+  },
   title: {
     default: "Hiten Balara | Augustus",
     template: "%s | Hiten Balara (Augustus)",
