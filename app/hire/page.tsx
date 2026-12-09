@@ -433,7 +433,7 @@ export default function HirePage() {
               <span className="inline-block px-2 sm:px-2.5 bg-[#E4E835] border-2 border-black">
                 soul &amp; speed
               </span>{" "}
-              — zero AI-template sludge.
+              - zero AI template sludge.
             </p>
 
             {/* Action Buttons (Full-Width Thumb Targets on Mobile) */}

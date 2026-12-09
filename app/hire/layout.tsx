@@ -11,9 +11,9 @@ export const metadata: Metadata = {
     canonical: "/hire",
   },
   openGraph: {
-    title: "Hire Hiten Balara (Augustus) — Web Studio & INR Bundles",
+    title: "Hire Hiten Balara | Augustus",
     description:
-      "Bespoke websites engineered with soul & speed — zero AI-template sludge. Launchpad (₹4,999), Craft Engine (₹12,999), Full-Stack Lab (₹24,999), or Custom Build.",
+      "Bespoke websites engineered with soul & speed - zero AI template sludge. Launchpad (₹4,999), Craft Engine (₹12,999), Full-Stack Lab (₹24,999), or Custom Build.",
     url: `${SITE_URL}/hire`,
     type: "website",
   },
