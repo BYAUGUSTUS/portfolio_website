@@ -52,7 +52,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Hiten Balara (Augustus) — Mechatronics Architect & Founder of DevSora",
+    default: "Hiten Balara | Augustus",
     template: "%s | Hiten Balara (Augustus)",
   },
   description:
