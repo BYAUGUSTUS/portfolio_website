@@ -1,0 +1,26 @@
+# Hiten Balara (Augustus)
+> Official portfolio and web engineering studio of Hiten Balara, professionally known as Augustus — Jaipur-based Mechatronics Architect, Robotics R&D Engineer, and Founder of DevSora.
+
+## Identity & Affiliations
+- Full Name: Hiten Balara
+- Professional Alias: Augustus / Augustus H. / By Augustus
+- Location: Jaipur, Rajasthan, India
+- Venture: DevSora (https://devsora.com) — Deep-tech robotics, autonomous systems, and assistive AI company pre-incubated at Atal Incubation Centre – Manipal University Jaipur (AIC MUJ).
+- Education: B.Tech in Computer and Communication Engineering, Manipal University Jaipur.
+
+## Core Engineering & Flagship Systems
+- RIO: Open-source AI assistance robot and robotics framework.
+- SignifyAI (SonoAI): Sub-15ms edge neural sign-language-to-voice assistive communication system.
+- VISOR & Neuraprox: Edge spatial perception and non-invasive biosensing systems at DevSora.
+
+## Pages on This Site
+- Home & Engineering Portfolio: https://byaugustus.vercel.app/
+- Web Development Studio & INR Packages: https://byaugustus.vercel.app/hire
+
+## Verified Profiles
+- DevSora: https://devsora.com
+- LinkedIn: https://linkedin.com/in/byaugustus
+- GitHub: https://github.com/byaugustus
+- X (Twitter): https://x.com/byaugustus
+- LeetCode: https://leetcode.com/u/by_augustus/
+- Crunchbase: https://www.crunchbase.com/person/hiten-balara

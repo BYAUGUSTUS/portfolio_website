@@ -865,7 +865,7 @@ export default function HirePage() {
                   ) : sendStatus === "sent" ? (
                     <>
                       <Check className="w-4 h-4 stroke-[3]" />
-                      <span>SENT TO INBOX ✓</span>
+                      <span>SENT TO INBOX</span>
                     </>
                   ) : (
                     <>
@@ -884,7 +884,7 @@ export default function HirePage() {
                   className="w-full sm:w-auto justify-center px-5 py-3.5 border-2 border-black bg-[#f2e2b6] hover:bg-[#DE9E48] text-black font-mono text-xs sm:text-sm font-bold uppercase tracking-widest shadow-[4px_4px_0px_#000000] transition-colors inline-flex items-center gap-2"
                 >
                   <Mail className="w-4 h-4" />
-                  <span>OPEN IN GMAIL WEB</span>
+                  <span>OPEN IN GMAIL</span>
                 </a>
 
                 <button
@@ -903,7 +903,7 @@ export default function HirePage() {
                 onClick={() => sound.play("key-click")}
                 className="self-center lg:self-auto font-mono text-xs font-bold uppercase tracking-widest underline decoration-2 underline-offset-4 hover:text-[#B82929] inline-flex items-center gap-1 py-1"
               >
-                <span>← BACK TO MAIN LAB</span>
+                <span>← BACK TO HOME</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
             </div>
