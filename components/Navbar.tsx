@@ -12,6 +12,7 @@ const NAV_ITEMS = [
   { label: "STACK", href: "#stack" },
   { label: "GITHUB", href: "#github" },
   { label: "CONTACT", href: "#contact" },
+  { label: "HIRE ME", href: "/hire"}
 ];
 
 function NavStrip({
